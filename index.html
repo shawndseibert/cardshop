@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card Unwrapping Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="hamburger-menu">
+        <div class="hamburger-icon" tabindex="0" aria-label="Menu" title="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <div class="hamburger-dropdown" style="display:none;">
+            <button id="new-game-btn" class="modern-btn">Start New Game</button>
+        </div>
+    </div>
+    <div class="container">
+        <div class="game-area">
+            <div id="card-display"></div>
+        </div>
+        <div id="money-and-buttons" style="width:100%; display:flex; flex-direction:column; align-items:center; margin:1.5rem 0;">
+            <div id="money-display">Money: $0</div>
+            <button id="unwrap-btn" class="modern-btn">Unwrap a Card!</button>
+            <button id="show-collection-btn" class="modern-btn">Card Book</button>
+        </div>
+        <div id="history"></div>
+        <div id="collection-modal" style="display:none; position:fixed; top:0; left:0; width:100vw; height:100vh; background:rgba(0,0,0,0.8); z-index:1000; justify-content:center; align-items:center;">
+            <div id="collection-content" style="background:#333; padding:2rem; border-radius:12px; max-width:90vw; max-height:80vh; overflow-y:auto; color:#fff;">
+                <h2>Card Book</h2>
+                <div id="collection-list"></div>
+                <button id="close-collection-btn" class="modern-btn" style="margin-top:1rem;">Close</button>
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>

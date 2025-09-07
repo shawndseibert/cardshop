@@ -1,0 +1,297 @@
+.history-entry {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.2em 0;
+}
+#money-display {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #0f0;
+    margin-bottom: 1rem;
+    text-align: right;
+}
+
+.sell-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.2em;
+    margin-left: 0.5em;
+    color: #fff;
+    transition: color 0.2s;
+}
+.sell-btn:hover {
+    color: #0f0;
+}
+.modern-btn {
+    background: #1976d2;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 0.8em 2em;
+    font-size: 1.15em;
+    font-weight: bold;
+    box-shadow: 0 2px 8px rgba(25, 118, 210, 0.18);
+    cursor: pointer;
+    margin: 0.7em 0;
+    transition: transform 0.18s cubic-bezier(.17,.67,.83,.67), box-shadow 0.2s, background 0.3s;
+}
+.modern-btn:hover {
+    background: #1565c0;
+    box-shadow: 0 4px 16px rgba(25, 118, 210, 0.28);
+    transform: scale(1.08);
+}
+.modern-btn:active {
+    background: #1976d2;
+    transform: scale(0.96);
+}
+.sell-btn {
+    background: #d32f2f;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 1.2em;
+    margin-left: 0.5em;
+    cursor: pointer;
+    transition: transform 0.18s cubic-bezier(.17,.67,.83,.67), box-shadow 0.2s, background 0.3s;
+    padding: 0.5em 1.2em;
+    font-weight: bold;
+    box-shadow: 0 2px 8px rgba(211, 47, 47, 0.18);
+}
+.sell-btn:hover {
+    background: #b71c1c;
+    box-shadow: 0 4px 16px rgba(211, 47, 47, 0.28);
+    transform: scale(1.08);
+}
+.sell-btn:active {
+    background: #d32f2f;
+    transform: scale(0.96);
+}
+.game-area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 360px;
+    margin-bottom: 1rem;
+}
+#card-display {
+    height: 340px;
+    width: 240px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #222;
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+body {
+    user-select: none;
+    background: #222;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container {
+    background: #333;
+    padding: 2vw 2vh;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.5);
+    text-align: center;
+    width: 100vw;
+    height: 100vh;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-frame {
+    width: 220px;
+    height: 320px;
+    margin: 1rem auto;
+    background: #222;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.5);
+    border: 4px solid #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.2rem 0.5rem;
+    position: relative;
+}
+.card-frame.common { border-color: #aaa; }
+.card-frame.rare { border-color: #4a90e2; }
+.card-frame.ultra { border-color: #ffd700; }
+.card-emoji {
+    font-size: 4rem;
+    margin-bottom: 0.5rem;
+    margin-top: 0.5rem;
+}
+.card-name {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #fff;
+    margin-bottom: 0.5rem;
+    text-shadow: 1px 1px 2px #000;
+}
+.card-rarity {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    color: #ffd700;
+    text-shadow: 1px 1px 2px #222;
+}
+#history {
+    margin-top: 2rem;
+    text-align: left;
+    height: 20vh;
+    overflow-y: auto;
+    font-size: 1rem;
+    background: #222;
+    border-radius: 8px;
+    border: 2px solid #444;
+    padding: 0.5rem;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Hamburger menu styles */
+#hamburger-menu {
+    position: fixed;
+    top: 1.2em;
+    right: 1.2em;
+    z-index: 2000;
+}
+.hamburger-icon {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    background: #333;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+    transition: background 0.2s;
+}
+.hamburger-icon:hover, .hamburger-icon:focus {
+    background: #444;
+}
+.hamburger-icon span {
+    display: block;
+    width: 20px;
+    height: 3px;
+    background: #fff;
+    margin: 3px 0;
+    border-radius: 2px;
+    transition: background 0.2s;
+}
+.hamburger-dropdown {
+    position: absolute;
+    top: 40px;
+    right: 0;
+    background: #222;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+    padding: 0.5em 1em;
+    min-width: 140px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+.hamburger-dropdown button {
+    width: 100%;
+    margin: 0.2em 0;
+}
+@media (max-width: 600px) {
+    #hamburger-menu {
+        top: 0.7em;
+        right: 0.7em;
+    }
+    .hamburger-icon {
+        width: 28px;
+        height: 28px;
+    }
+    .hamburger-icon span {
+        width: 16px;
+        height: 2.5px;
+        margin: 2px 0;
+    }
+    .hamburger-dropdown {
+        top: 32px;
+        min-width: 110px;
+        padding: 0.3em 0.7em;
+    }
+}
+
+/* Responsive styles for mobile */
+@media (max-width: 600px) {
+    body, .container {
+        width: 100vw;
+        height: 100vh;
+        padding: 0;
+        margin: 0;
+        border-radius: 0;
+        box-shadow: none;
+    }
+    .container {
+        padding: 0.5em;
+        min-width: 0;
+        min-height: 0;
+    }
+    .game-area {
+        min-height: 220px;
+        margin-bottom: 0.5rem;
+    }
+    #card-display, .card-frame {
+        width: 90vw;
+        max-width: 320px;
+        height: auto;
+        min-height: 180px;
+        padding: 0.5em;
+    }
+    .card-frame {
+        padding: 0.7em 0.3em;
+        margin: 0.5em auto;
+    }
+    .card-emoji {
+        font-size: 3rem;
+        margin-bottom: 0.3rem;
+        margin-top: 0.3rem;
+    }
+    .card-name {
+        font-size: 1.1rem;
+        margin-bottom: 0.3rem;
+    }
+    .card-rarity {
+        font-size: 1rem;
+        margin-bottom: 0.3rem;
+    }
+    #money-display {
+        font-size: 1.1rem;
+        margin-bottom: 0.5rem;
+    }
+    .modern-btn, .sell-btn {
+        font-size: 1em;
+        padding: 0.5em 1em;
+        margin: 0.4em 0;
+    }
+    #history {
+        font-size: 0.95rem;
+        max-width: 98vw;
+        height: 18vh;
+        padding: 0.3em;
+    }
+}
